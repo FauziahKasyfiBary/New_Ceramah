@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profil | Kajian Ustadz Said Ali</title>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="profil">
+
+<header class="hero"><div class="in"><div class="t"><h1 id="hn">Ustadz H. Said Ali</h1><p id="hr">Kumpulan video ceramah dan jadwal kajian, dalam satu tempat.</p><a class="btn" href="ceramah.html" id="tonton">Tonton ceramah</a></div>
+<img src="foto.jpg" alt="Ustadz H. Said Ali tersenyum mengenakan peci hitam"></div></header><div class="kain"></div>
+<nav aria-label="Menu"><div class="in"><a href="ceramah.html">Ceramah</a><a href="jadwal.html">Jadwal</a><a href="majelis.html">Majelis ta'lim</a><a href="profil.html" aria-current="page">Profil</a><a href="galeri.html">Galeri</a><a href="kelola.html">Kelola</a></div></nav>
+<div id="msg" role="status" hidden></div>
+<div class="nxt" id="nxt" hidden><div class="in" id="nxi"></div></div>
+<section id="infos" style="background:var(--soft);padding:0 max(5vw,16px)" aria-label="Pengumuman"><div class="in" id="infl"></div></section>
+
+<main>
+<section id="p-profil" class="band"><div class="in"><div class="top"><h2>Profil</h2><button class="pri mg" data-e="profil" data-id="utama">Isi profil</button></div><div id="pl"></div>
+<div class="ud" id="ud" hidden><h3>Undang Ustadz atau ajukan pertanyaan</h3><div class="two"><label>Nama Anda<input id="un" autocomplete="name"></label><label>Keperluan<select id="uk"><option>Undangan ceramah</option><option>Pertanyaan agama</option><option>Bergabung dengan majelis</option></select></label></div><label>Pesan<textarea id="up" rows="3" placeholder="Tanggal, tempat, dan acaranya, atau pertanyaan Anda"></textarea></label><div class="row"><a class="btn pri" id="ua" target="_blank" rel="noopener">Lanjut ke WhatsApp</a><span class="dim sm">Pesan dikirim dari WhatsApp Anda sendiri.</span></div></div></div></section>
+</main>
+
+<div class="kain" style="margin-top:20px"></div><footer><div class="band" style="padding-block:26px"><div class="in"><b id="fn">Ustadz H. Said Ali</b><span>Semoga setiap ceramah menjadi ilmu yang bermanfaat.</span></div></div></footer>
+
+<dialog id="dv" aria-labelledby="dvh"><form id="fv" novalidate><h2 id="dvh">Unggah ceramah</h2>
+<div id="src" style="display:grid;gap:14px"><label class="drop" id="drop"><span style="font-size:18px">Pilih atau seret video ke sini</span><small>MP4 atau WebM, maksimal <span id="mx" style="display:inline">40</span> MB per berkas. Ceramah panjang: pilih beberapa bagian sekaligus, nanti diputar bersambung.</small><input type="file" id="file" accept="video/mp4,video/webm" multiple></label><ol id="fl" class="sm"></ol>
+<label>Atau tautan video<input id="link" type="url" inputmode="url" placeholder="https://youtube.com/watch?v=…"><small>Untuk video panjang. YouTube, Facebook, atau situs lain.</small></label></div>
+<label>Judul ceramah<input id="title" maxlength="140"></label>
+<div class="two"><label>Tema<input id="topic" list="tl" maxlength="40" placeholder="Misalnya: Akhlak"><datalist id="tl"></datalist></label><label>Tanggal ceramah<input id="date" type="date"></label></div>
+<label>Tempat<input id="place" maxlength="120" placeholder="Nama masjid atau majelis"></label>
+<label>Ringkasan<textarea id="sum" rows="3"></textarea></label>
+<label>Poin ceramah<textarea id="chap" rows="3" placeholder="0:00 Pembukaan&#10;4:30 Isi pokok"></textarea><small>Satu baris satu poin: menit, lalu judul. Jamaah bisa langsung melompat ke bagian itu.</small></label>
+<label>Gambar sampul (opsional)<input id="cover" type="file" accept="image/jpeg,image/png,image/webp"><small>Jika kosong, diambil otomatis dari video.</small></label>
+<p class="err" id="ev" role="alert" hidden></p><p id="pv" role="status" hidden></p><progress id="bar" max="1" value="0" style="width:100%;height:14px;accent-color:#c9962c" hidden aria-label="Kemajuan unggahan"></progress>
+<div class="row"><button class="pri" id="okv">Simpan</button><button type="button" class="tutup">Batal</button></div></form></dialog>
+
+<dialog id="dg" aria-labelledby="dgh"><form id="fg" novalidate><h2 id="dgh">Masuk sebagai pengelola</h2>
+<p>Video disimpan ke repositori GitHub situs ini. Hanya pemegang kunci akses yang bisa mengunggah.</p>
+<label>Repositori<input id="grepo" placeholder="nama-akun/nama-repositori" autocapitalize="none" spellcheck="false"></label>
+<label>Kunci akses GitHub (token)<input id="gtok" type="password" autocomplete="off" placeholder="github_pat_…"><small>Dikirim hanya ke GitHub. Jangan bagikan kunci ini kepada siapa pun.</small></label>
+<label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" id="gin" style="width:22px;min-height:22px;flex:none">Ingat di perangkat ini</label>
+<details><summary style="cursor:pointer;font-weight:700;padding:8px 0">Cara membuat kunci akses</summary><ol style="margin:6px 0;padding-left:22px"><li>Buka <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" style="color:inherit">halaman token GitHub</a>.</li><li>Isi nama dan masa berlakunya.</li><li>Di Repository access, pilih Only select repositories, lalu pilih repositori situs ini.</li><li>Di Permissions, tambahkan Contents dan ubah menjadi Read and write.</li><li>Klik Generate token, salin kuncinya, lalu tempel di atas.</li></ol></details>
+<p class="err" id="eg" role="alert" hidden></p><div class="row"><button class="pri" id="okg">Masuk</button><button type="button" class="tutup">Batal</button></div></form></dialog>
+
+<dialog id="dj" aria-labelledby="djh"><form id="fj" novalidate><h2 id="djh"></h2><div id="jf" style="display:grid;gap:16px"></div><datalist id="mjl"></datalist><p class="err" id="ej" role="alert" hidden></p><p id="pj" role="status" hidden>Menyimpan…</p><div class="row"><button class="pri" id="okj">Simpan</button><button type="button" class="tutup">Batal</button></div></form></dialog>
+
+<script src="app.js"></script>
+</body></html>
